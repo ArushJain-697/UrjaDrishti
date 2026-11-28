@@ -1,7 +1,7 @@
 """Every constant in one place. Tests fail if a site constant appears as a literal elsewhere.
 
 Sites are real Karnataka renewable locations; the capacities are *modelled* 100 MW AC blocks,
-not the real plants' nameplate (the real SCADA data is not public). See docs/HONESTY.md.
+not the real plants' nameplate (the real SCADA data is not public). See "Known limitations" in README.md.
 """
 from dataclasses import dataclass
 from pathlib import Path

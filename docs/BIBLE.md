@@ -24,7 +24,7 @@ forecast-time signals, then calibrate each tier separately (Mondrian CQR).
 | Linear MOS (classic post-processing) | Bias-corrected point | No band, no tiers |
 | ML point forecast (most hackathon entries) | Lower MAE | Says nothing about which hours to distrust |
 | Quantile model + one global calibration | A band | Falls into the Flat-Band Trap |
-| **UrjaDrishti** | Per-hour band with tier-level coverage, deterministic schedule, RED → human | Simulated plant output (see HONESTY) |
+| **UrjaDrishti** | Per-hour band with tier-level coverage, deterministic schedule, RED → human | Simulated plant output (see README, Known limitations) |
 
 ## 4. Principle
 **The model estimates; it never files.** The schedule is a fixed rule over the calibrated distribution, and

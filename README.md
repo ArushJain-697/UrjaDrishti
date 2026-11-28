@@ -4,7 +4,7 @@
 
 Day-ahead solar and wind forecasts for Karnataka, with a calibrated range for every hour
 
-[Design decisions](docs/BIBLE.md) · [What's real and what's simulated](docs/HONESTY.md) · [Build log](docs/BUILD_LOG.md) · [Benchmark plan](docs/BENCHMARK_PLAN.md)
+[Design decisions](docs/BIBLE.md) · [Build log](docs/BUILD_LOG.md) · [Benchmark plan](docs/BENCHMARK_PLAN.md)
 
 </div>
 
@@ -395,7 +395,6 @@ python -m pytest -q               # 11 tests, including property tests with gene
 ## Documentation
 
 - [`docs/BIBLE.md`](docs/BIBLE.md): design, the trap, positioning and likely questions
-- [`docs/HONESTY.md`](docs/HONESTY.md): what each component really is: real, simulated or assumed
 - [`docs/BUILD_LOG.md`](docs/BUILD_LOG.md): what went wrong and how it was found
 - [`docs/V3_SEAL.md`](docs/V3_SEAL.md): the held-out tests, written down before the code
 - [`docs/BENCHMARK_PLAN.md`](docs/BENCHMARK_PLAN.md): the CPU test list, written before measuring
