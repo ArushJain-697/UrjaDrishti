@@ -16,7 +16,7 @@ def main():
     n = json.loads((R / "bench_nets.json").read_text())
     cpu = t["cpu"]
     L = [f"Measured on an {cpu.get('cpu')} (CPU features: {', '.join(cpu.get('cpu_features', []))}), on one thread, "
-         "over the validation period (Apr–Oct 2025). The Raspberry Pi 5 benchmark hasn't been run yet. Latency is the "
+         "over the validation period (Apr–Oct 2025). Raspberry Pi 5 results are in a separate table below. Latency is the "
          "median of at least 200 timed runs after warm-up, with p99 in brackets. Lower CRPS is better. The test list was "
          "written before measuring: [`docs/BENCHMARK_PLAN.md`](docs/BENCHMARK_PLAN.md).", ""]
     for kind in ("solar", "wind"):
